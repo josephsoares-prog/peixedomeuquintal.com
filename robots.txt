@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://peixedomeuquintal.com/sitemap.xml
