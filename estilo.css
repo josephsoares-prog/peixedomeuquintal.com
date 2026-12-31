@@ -25,7 +25,7 @@ input{display:block;width:100%;min-height:46px;margin-top:4px;padding:8px 12px;f
 dl{margin:28px 0 0}dl div{display:grid;grid-template-columns:minmax(0,.35fr) minmax(0,1fr);gap:4px 32px;padding:18px 0;border-top:2px solid var(--k)}dt{font:24px/1.15 Gloock,Georgia,serif}dd{margin:0;max-width:68ch}
 article header p{margin:0}article h1{font-size:clamp(42px,8.4vw,116px);line-height:1.02;margin:10px 0 16px;overflow-wrap:break-word}article .sub{font:clamp(24px,3.6vw,40px)/1.1 Gloock,Georgia,serif;margin:-6px 0 18px}
 article .soon .sub{margin:0 0 28px}
-.txt{max-width:66ch;margin-inline:auto;font-size:19px;line-height:1.65;overflow-wrap:break-word}.txt p{margin:0 0 1.05em}
+.txt{max-width:66ch;margin-inline:auto;font-size:19px;line-height:1.65;overflow-wrap:break-word}.txt p{margin:0 0 1.05em}.txt .fonte{margin:1.8em 0 0;font-size:15px;color:#40525d}
 .pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;border-top:4px solid var(--k);margin-top:40px;padding-top:20px}.pn a{font:22px/1.2 Gloock,Georgia,serif;text-decoration:none}.pn a:hover{text-decoration:underline}.pn small{display:block;font:15px "Source Serif 4",Georgia,serif;margin-bottom:4px}.nx{text-align:right;grid-column:2}
 footer{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;padding-block:32px!important}footer p{margin:0}.pos{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;font-size:13px;opacity:.72}.pos:hover,.pos:focus-visible{opacity:1}.pos svg{width:106px;height:auto}
 @media(max-width:760px){.yr ul{columns:1}.yr{grid-template-columns:1fr}}
