@@ -1,8 +1,12 @@
 {
-  // Cloudflare publishes this repository's main branch as peixedomeuquintal.com
+  // Cloudflare publishes this repository's main branch as peixedomeuquintal.com.
+  // The route starts with * on purpose: the form's routes start the same way and must stay the more specific ones.
+  // Way back: take "routes" out and push, and delete the route in Cloudflare. The older Pages project then answers again.
   "name": "peixe-site",
   "compatibility_date": "2026-12-17",
-  "workers_dev": true,
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "*peixedomeuquintal.com/*", "zone_name": "peixedomeuquintal.com" }],
   "assets": {
     "directory": ".",
     "not_found_handling": "404-page"
